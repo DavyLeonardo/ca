@@ -1,0 +1,98 @@
+.calculator-grid {
+background-image: url(pp.jpg);
+    display: grid;
+    justify-content: center;
+    grid-template-columns: repeat(4, 100px);
+    grid-template-rows: minmax(120px, auto) repeat(5, 100px);
+    border-radius: 8px;
+}
+
+.span-two {
+    background-image: url(p.jpg);
+    background-size: cover;
+    grid-column: span 2;
+}
+
+.output {
+    grid-column: 1 / -1; /* O visor ocupa todas as 4 colunas */
+  background-image: url(u.jpg);
+  background-size: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: space-around;
+    padding: 10px;
+    word-wrap: break-word;
+    word-break: break-all;
+    border-radius: 8ps;
+}
+/* ... (outros estilos de botões e fontes) ... */
+.carros{
+background-image: url(020c3b27ae4721e79ab5b62b9c7d5c0d.jpg);
+background-size: cover;
+}
+.carross{
+background-image: url(24d74441574cbe18bdc6173fa918840f.jpg);
+background-size: cover;
+}
+.carrosss{
+background-image: url(3406453188d4285cb271cae6f407dfe6.jpg);
+background-size: cover;
+}
+.carrossss{
+background-image: url(36b31238b2f7cdad9ed1fb593c4ad0b6.jpg);
+background-size: cover;
+}
+.carrosssss{
+background-image: url(6045276d71ad10db931796fbbc7f1051.jpg);
+background-size: cover;
+}
+.carrossssss{
+background-image: url(71addde76a85375ec6682cc7bf2ade4f.jpg);
+background-size: cover;
+}
+.carrosssssss{
+background-image: url(b97b755d6de75d38d6ee92f9e4dc8367.jpg);
+background-size: cover;
+}
+.carrossssssss{
+background-image: url(fc8ad5fc82dd4e5ef1de200c09c8326f.jpg);
+background-size: cover;
+}
+.carrosssssssss{
+background-image: url(4c59fa61f22da4a7743f26860e7be20c.jpg);
+background-size: cover;
+}
+.carrossssssssss{
+background-image: url(67e7a55cc772d40bf2af96681617752c.jpg);
+background-size: cover;
+}
+.oi{
+background-image: url(1.jpg);
+background-size: cover;
+}
+.oii{
+background-image: url(2.jpg);
+background-size: cover;
+}
+.oiii{
+background-image: url(3.jpg);
+background-size: cover;
+}
+.oiiii{
+background-image: url(4.jpg);
+background-size: cover;
+}
+.ponto{
+background-image: url(5.jpg);
+background-size: cover;
+}
+.pontoo{
+background-image: url(6.jpg);
+background-size: cover;
+
+}
+
+
+
+
